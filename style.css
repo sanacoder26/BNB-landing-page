@@ -658,3 +658,285 @@ p {
   margin-top: 10px;
   color: #a9a9a9;
 }
+
+/* ========================================================= */
+/*                   RESPONSIVE MEDIA QUERIES                */
+/* ========================================================= */
+
+/* Base responsive image / video resets */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make navbar height adaptable for responsive wrapping */
+.navbar {
+  height: auto;
+  min-height: 150px;
+  padding-bottom: 20px;
+}
+
+.recommend-videos {
+  gap: 10px;
+}
+
+/* Allow mobile menu to toggle smoothly */
+.twonavbar {
+  transition: max-height 0.3s ease-in-out;
+}
+
+/* ----------------- Breakpoint: 1400px ----------------- */
+@media (max-width: 1400px) {
+  .best-child, .new-child {
+    width: 90%;
+  }
+}
+
+/* ----------------- Breakpoint: 992px ----------------- */
+@media (max-width: 992px) {
+  .logo img {
+    width: 140px;
+  }
+  
+  .navlinks {
+    column-gap: 15px;
+    font-size: 13px;
+  }
+  
+  .category {
+    width: 95%;
+  }
+  
+  .best-child {
+    width: 95%;
+  }
+  
+  .fchild {
+    width: 95%;
+    gap: 30px;
+  }
+  
+  .faq-child2 {
+    width: 95%;
+    column-gap: 20px;
+  }
+  
+  .recommend-videos video {
+    width: 45%; /* 2 per row */
+  }
+  
+  .follow-bottom img {
+    width: 30%; /* ~3 per row */
+    height: 150px;
+  }
+  
+  .top-main h1, .new-head h1 {
+    font-size: 22px;
+  }
+}
+
+/* ----------------- Breakpoint: 768px (Tablet & Mobile) ----------------- */
+@media (max-width: 768px) {
+  /* Topbar scaling */
+  .topbar {
+    font-size: 11px;
+    padding: 10px;
+    height: auto;
+  }
+  
+  /* Navbar adjustments */
+  .navbar {
+    min-height: auto;
+    padding-bottom: 0px;
+  }
+  
+  .onenavbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .socialicons {
+    display: none; /* Hide social icons on mobile to save space */
+  }
+  
+  .icons {
+    gap: 10px;
+  }
+  
+  .menu-toggle {
+    display: inline-block !important; /* Display hamburger */
+    font-size: 20px;
+    padding: 10px;
+  }
+  
+  .twonavbar {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    background-color: white;
+    padding: 0;
+  }
+  
+  .twonavbar.active {
+    max-height: 500px;
+    padding-bottom: 15px;
+  }
+  
+  .navlinks {
+    flex-direction: column;
+    width: 100%;
+    padding-top: 10px;
+    row-gap: 0;
+  }
+  
+  .navlinks li {
+    padding: 12px 0;
+    width: 100%;
+    border-bottom: 1px solid #eee;
+  }
+  
+  /* Buttons touch-friendly */
+  .icons i {
+    padding: 10px;
+  }
+  
+  /* Hero section */
+  .whatsapp-image {
+    right: 15px;
+    bottom: 20px;
+  }
+  
+  .whatsapp-image img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  /* Shop category images stack dynamically */
+  .category img {
+    width: 45%;
+  }
+  
+  /* Items grid */
+  .bottom-main {
+    gap: 10px;
+  }
+  
+  .item {
+    width: 45%; 
+    padding: 5px;
+  }
+  
+  .item img {
+    width: 100%;
+    padding: 0;
+  }
+  
+  .item h2 {
+    font-size: 13px;
+  }
+  
+  /* FAQ section stacking */
+  .faq-child1 > button {
+    width: 95%;
+  }
+  
+  .icon-box {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+  
+  .text {
+    width: 95%;
+  }
+  
+  /* Footer layout stacking */
+  .fchild {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .fchild h3, .fchild p {
+    padding-bottom: 20px;
+  }
+  
+  .f4-child input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border-radius: 20px;
+  }
+  
+  #input-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .f4-child button {
+    position: static;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 20px;
+    margin-top: 5px;
+  }
+  
+  .f-icons {
+    justify-content: center;
+    padding-top: 15px;
+  }
+  
+  #tag-0, #tags {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  #tags {
+    top: 20px;
+  }
+  
+  .featured-child {
+    height: auto;
+  }
+}
+
+/* ----------------- Breakpoint: 380px (Small Mobile) ----------------- */
+@media (max-width: 380px) {
+  .logo img {
+    width: 110px;
+  }
+  
+  .top-main h1, .new-head h1 {
+    font-size: 18px;
+  }
+  
+  .top-main button {
+    padding: 8px 30px;
+  }
+  
+  .item {
+    width: 100%; /* Stack 1 per row */
+  }
+  
+  .recommend-videos video {
+    width: 100%; /* 1 per row */
+  }
+  
+  .follow-bottom img {
+    width: 45%; /* 2 per row */
+    height: 120px;
+  }
+  
+  .category img {
+    width: 100%;
+  }
+  
+  .whatsapp-image {
+    right: 10px;
+    bottom: 15px;
+  }
+}
